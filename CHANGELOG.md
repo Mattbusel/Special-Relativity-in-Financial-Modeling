@@ -8,6 +8,10 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## Unreleased
+
+- Docs: new project site at https://mattbusel.github.io/Special-Relativity-in-Financial-Modeling/ ("Every price bar gets a Lorentz factor."), with install box, linked proof numbers and structured data; new social preview card.
+
 ## Release Process
 
 ### Tagging a release
